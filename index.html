@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthsary Letters 💗</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffc7de;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.paper, .monthsary-box, .anniv-box {
+    background: white;
+    padding: 40px;
+    width: 90%;
+    max-width: 750px;
+    border-radius: 20px;
+    border: 3px solid #ff8fb4;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #ff4f9a;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #ff8fb4;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ff75a7;
+    transform: scale(1.05);
+}
+
+.monthsary-box, .anniv-box {
+    display: none;
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+iframe {
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 9TH MONTHSARY -->
+<div class="paper">
+<h1>Happy 9th Monthsary, Baby!!! 💗</h1>
+<p>
+Happy 9th babe!
+
+Baby!!! Almost 1 year na since we've met hahaha time flies no. Who knew I would meet you sa cringiest website I know hahaha. I really did not expect I would settle for LDR but you make it so easy to love you. I love you so much with all my heart babe!
+
+I cannot believe you are employed na din!!! You are one step closer sa dreams mo and I am so proud of you for pushing through kahit pagod ka na and out of creative juice. I am always here to support you if it ever gets too much babe.
+
+Ang pangit lagi ng monthsaries natin may period ka hahaha but I know you have been emotional lately. Whether anxiety or insecurities, I will reassure you a thousand times and be someone you can lean on always.
+
+I really love you babe. Never forget that you are my best friend, my girlfriend, my wife, and the love of my life. Always.
+</p>
+</div>
+
+<!-- BUTTONS -->
+<button onclick="playMusic()">💗 Play Music</button>
+<button onclick="show10th()">💞 10th Monthsary</button>
+<button onclick="show11th()">💗 11th Monthsary</button>
+<button onclick="showAnniv()">Anniversary</button>
+
+<!-- 10TH MONTHSARY -->
+<div id="monthsary10" class="monthsary-box">
+<h2>Happy 10th Monthsary, Babe! 💗</h2>
+<p>
+Happy 10th babe!
+
+10 months na agad. Ang bilis no hahaha. Thank you for sticking with me. For the patience, effort, and late night calls kahit pagod ka na from work.
+
+I am so proud of you babe. You are one step closer to your dreams. Dati si mami mo bumibili ng things for you, ngayon ikaw na. I am proud of you in every way.
+
+Ten months na kitang girlfriend and ikaw yung best decision na nagawa ko. Thank you for loving me and choosing me.
+
+I love you sobra. In this life, past life, and future. Happy 10th babe kahit fan ka ni Hev Abi.
+</p>
+</div>
+
+<!-- 11TH MONTHSARY -->
+<div id="monthsary11" class="monthsary-box">
+<h2>Happy 11 Months of Love, Baby! 💗</h2>
+<p>
+Happy 11 months of love baby!
+
+Ang bilis no. In 11 months you grew so much. You became more confident, learned to communicate better, and became a topnotcher. I am so proud of you baby.
+
+I know I am not perfect at expressing myself but I am trying. Please do not give up on me. I love you more than you know and I promise I will catch up.
+
+You are the best thing that ever happened to me. When I finally catch up, I will ask you to marry me. You promised you would say yes.
+</p>
+</div>
+
+<!-- ANNIVERSARY -->
+<div id="annivPage" class="anniv-box">
+<h2>To the Love of My Life 💗</h2>
+<p>
+When I first met you, everything felt natural. We connected so easily. It felt like we had known each other for years and were simply catching up. I had a feeling that what we had could turn into something more even though it scared me. I had never been in a long distance relationship before, but I would take that risk again without hesitation.
+
+Falling in love with you was the easiest thing I have ever done. I fell hard and every day I try to show you how much you mean to me. I love the way you talk, your laugh when you wake up from a dream during our sleep calls, your eyes, your smile, and your mind. Everything that makes you who you are is something I love deeply.
+
+You inspire me to do better and to work harder for our future. You are always on my mind. You are my best friend, my girlfriend, my other half, and the love of my life. You make me whole.
+
+I would be the happiest man in the world if I get to spend the rest of my life with you every day.
+
+I love you so much, Irene.
+Happy Anniversary.
+</p>
+</div>
+
+<!-- MUSIC -->
+<iframe id="player" allow="autoplay"></iframe>
+
+<script>
+let ytURL = "https://www.youtube.com/embed/UoPd8mFDJjo?autoplay=1&loop=1&playlist=UoPd8mFDJjo";
+
+function playMusic() {
+    document.getElementById("player").src = ytURL;
+}
+
+function show10th() {
+    document.getElementById("monthsary10").style.display = "block";
+}
+
+function show11th() {
+    document.getElementById("monthsary11").style.display = "block";
+}
+
+function showAnniv() {
+    const a = document.getElementById("annivPage");
+    a.style.display = "block";
+    a.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
